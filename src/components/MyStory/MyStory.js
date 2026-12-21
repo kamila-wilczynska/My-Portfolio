@@ -13,100 +13,146 @@ function MyStory() {
       <Hero heroImage={myStoryBackgroundImage2} />
       <div className={styles.section}>
         <div className={styles.mystory}>
-          <h2>My Journey to Web Development</h2>
+          <h2>My journey into tech</h2>
           <p className={styles.mystoryContentParagraph}>
-            My path to web development has been a winding but incredibly
-            fulfilling journey. My background might be unconventional for a web
-            developer, but it's filled with experiences that make me a unique
-            and valuable addition to the tech world.
+            My route into web development wasn't exactly conventional. There
+            were a few detours, some mountain adventures, a career in emergency
+            medicine and a move to another country along the way. Looking back,
+            though, it all makes surprisingly good sense.
           </p>
           <p className={styles.mystoryContentParagraph}>
-            I graduated in International Security and Paramedicine. As a child,
-            I didn't like foreign languages because I never thought I'd leave my
-            country. But as I grew older, my curiosity blossomed. I believe
-            everyone has a superpower, and mine are curiosity and persistence.
-            This superpower allowed me to finish two degrees, volunteer with a
-            mountain rescue team, volunteering in couple of different projects
-            (teaching first aid in primary schools or organizing time for kids
-            in orphanage in DRC) my curiosity led me to hitchhike, travel, meet
-            fascinating people, scuba diving, skiing, paragliging, run
-            halfmaraton or dive into creative projects like painting, soap
-            making or cooking. These experiences made me appreciate different
-            cultures and even sparked a love for foreign languages.
+            I believe everyone has a superpower. Mine are curiosity and
+            persistence. Curiosity gets me into new situations, and persistence
+            helps me figure out what to do once I'm there.
           </p>
           <p className={styles.mystoryContentParagraph}>
-            After graduating, I worked as a paramedic, helping people recover
-            from accidents. This job required not only medical skills but also
-            empathy and mental resilience. During winters, I also worked as a
-            paramedic on ski slopes. These roles were challenging but rewarding.
-          </p>
-
-          <p className={styles.mystoryContentParagraph}>
-            Craving new experiences, I decided to move abroad. Initially, I
-            didn't have the confidence to take on a highly qualified job. But as
-            I got used to different English accents and cultures, I landed a job
-            at a pharmaceutical company as a drug compounder. This role improved
-            my English and introduced me to the life-saving industry. However,
-            the repetitive tasks made me realize that I needed a more dynamic
-            role.
+            I studied International Security and Paramedicine, volunteered with
+            a mountain rescue team, taught first aid in primary schools and took
+            part in a volunteering project at an orphanage in the Democratic
+            Republic of the Congo. Outside of work, curiosity led me to
+            hitchhiking, scuba diving, skiing, paragliding, running a half
+            marathon and experimenting with everything from painting to soap
+            making.
           </p>
           <p className={styles.mystoryContentParagraph}>
-            I transitioned to a company specializing in bespoke glass designs, a
-            field entirely new to me but free from repetitive tasks. During this
-            period, I took the Gallup CliftonStrengths test, which highlighted
-            my top strengths: Input, Empathy, Connectedness, Ideation, and
-            Intellection. These insights made me realize my passion for
-            collaboration, project influence, and seeing tangible outcomes of my
-            work. I also spent my free time learning creative software like
-            Adobe and DaVinci, thoroughly enjoying creating visually appealing
-            projects. These experiences collectively nudged me towards the tech
-            world, where I could combine my strengths and passions.
-          </p>
-          <p className={styles.mystoryContentParagraph}>
-            Later on, I undertook some onlline courses, balancing a full-time
-            job, and began teaching myself HTML, CSS, JavaScript, and WordPress.
-            It was tough, and I was often exhausted, but I was determined. My
-            hard work paid off when I was selected to participate in the
-            TechNative Digital Bootcamp in Brighton in March 2024—a competitive
-            program, where I could focus just on gaining technical knowledge and
-            developing soft skills.
+            Ironically, as a child, I wasn't particularly interested in learning
+            foreign languages because I never imagined leaving Poland. Life
+            clearly had other plans.
           </p>
 
-          <h2 className={styles.paragraph_header}>
-            What makes me an outstanding Junior Web Developer
-          </h2>
-
+          <h3 className={styles.paragraph_header}>From saving lives to solving problems</h3>
           <p className={styles.mystoryContentParagraph}>
-            <strong>Passion and Curiosity:</strong> My life is driven by a
-            passion for learning and discovering new things.
-            <br />
-            <strong>Empathy and Communication:</strong> Working with patients
-            has honed my ability to listen, empathize, and communicate
-            effectively—skills essential for teamwork and user-focused design.
-            <br />
-            <strong>Strategic Thinking and Ideation:</strong> My strategic
-            thinking and ideation skills help me approach problems creatively
-            and find effective solutions.
-            <br />
-            <strong>Connectedness:</strong> My ability to see the big picture
-            and understand how different elements connect makes me a thoughtful
-            and considerate team member.
-            <br />
-            <strong>Input and Intellection: </strong>My love for gathering
-            information and deep thinking allows me to contribute valuable
-            insights and innovative ideas.
-            <br />
-            <strong>Adaptability: </strong>My journey shows that I can adapt to
-            new environments and challenges, thriving under pressure.
-            <br />
-            <strong>Dedication to Tech:</strong> Despite a full-time job, I
-            dedicated myself to learning web development, showing my commitment
-            and passion for the field. <br />
+            After graduating, I worked as a paramedic, including on ski slopes
+            during the winter. Emergency medicine taught me how to think clearly
+            under pressure, communicate effectively and make decisions when
+            things don't go according to plan.
           </p>
           <p className={styles.mystoryContentParagraph}>
-            I'm excited to bring my unique experiences, energy, and passion for
-            technology to a junior web developer role. I'm eager to learn, grow,
-            and contribute to projects that make a difference.
+            Interestingly, these skills also come in handy when a production
+            website decides to misbehave.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            Moving to the UK brought a whole new set of challenges. I worked in
+            pharmaceutical manufacturing before moving into the bespoke glass
+            industry. Each role taught me something different about people,
+            processes, responsibility and problem-solving.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            Around that time, I discovered an interest in creative software,
+            photography and video editing. I also took the Gallup CliftonStrengths
+            assessment, which helped me better understand what motivates me:
+            learning, connecting ideas, understanding people and finding creative
+            solutions.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            Technology felt like a natural place to bring all of those interests
+            together.
+          </p>
+
+          <h3 className={styles.paragraph_header}>The leap into tech</h3>
+          <p className={styles.mystoryContentParagraph}>
+            I started teaching myself HTML, CSS, JavaScript and WordPress
+            alongside a full-time job. Learning after a long working day wasn't
+            always easy, and there were plenty of evenings when my code and I
+            weren't on speaking terms.
+          </p>
+          <p className={styles.mystoryContentParagraph}>But I kept going.</p>
+          <p className={styles.mystoryContentParagraph}>
+            In March 2024, I joined the Full Stack Engineer Bootcamp at TechNative
+            Digital in Brighton, where I developed my technical skills, worked on
+            collaborative projects and gained a solid foundation in software
+            development.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            What started as curiosity became a career.
+          </p>
+
+          <h3 className={styles.paragraph_header}>From learning to building</h3>
+          <p className={styles.mystoryContentParagraph}>
+            In January 2025, I joined GB News as a Junior Web Developer and later
+            progressed to a Mid-Level Web Developer.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            Working in a fast-paced digital media environment gave me the
+            opportunity to develop features for a live production website,
+            integrate third-party services, build interactive campaign pages and
+            work with payment, subscription and content management systems.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            It also taught me that writing code is only one part of being a
+            developer. Understanding the problem, asking the right questions,
+            collaborating with others and making sure the solution works reliably
+            are just as important.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            One of the most rewarding things about my career change has been
+            seeing something I've built being used by real people.
+          </p>
+
+          <h2 className={styles.paragraph_header}>What I bring to the team</h2>
+          <p className={styles.mystoryContentParagraph}>
+            <strong>Curiosity</strong> — I genuinely enjoy understanding how
+            things work. Sometimes one technical question turns into five more,
+            but that's usually where the interesting discoveries happen.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            <strong>Problem-solving</strong> — My experience across healthcare
+            and technology has taught me to approach problems logically,
+            investigate their causes and remain calm under pressure.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            <strong>Empathy and collaboration</strong> — Working with patients,
+            customers, developers and cross-functional teams has helped me
+            understand different perspectives and communicate effectively.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            <strong>Adaptability</strong> — Changing careers, moving abroad and
+            working across different industries have made me comfortable
+            navigating unfamiliar situations.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            <strong>Creativity</strong> — I enjoy connecting ideas, exploring
+            alternative approaches and finding practical solutions to complex
+            problems.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            <strong>Ownership</strong> — I like seeing things through, from
+            understanding the initial requirements to implementation, testing
+            and troubleshooting.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            My career hasn't followed a straight line, and I wouldn't change that.
+            Every chapter has contributed something to the developer and person I
+            am today.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            Now, I'm looking forward to the next challenge, working with curious
+            people, building useful things and continuing to learn along the way.
+          </p>
+          <p className={styles.mystoryContentParagraph}>
+            And if there's one thing I've learned from both paramedicine and
+            programming, it's that staying calm and knowing which questions to ask
+            can make all the difference.
           </p>
           <p className={styles.mystoryContentParagraph}>
             <Link to="/" className={styles.backToHome}>

@@ -9,9 +9,29 @@ import countryApi1 from "./assets/images/countries1.png";
 import dbimage from "./assets/images/db_challenge.png";
 import project3 from "./assets/images/project3.png";
 import wilkowyja from "./assets/images/wilkowyja.png";
-import scheduler from "./assets/images/scheduler.png"
+import scheduler from "./assets/images/scheduler.png";
+import wrap2026 from "./assets/images/wrap2026img.png";
+import tickets from "./assets/images/tickets.png";
 
 const ProjectCardData = [
+  {
+    category: "Commercial Projects",
+    imgsrc: wrap2026,
+    title: "Wrap 2026",
+    Technologies: "React, CSS",
+    text: "A responsive, interactive year-in-review experience that transforms simulated user activity into a personalised visual summary. Built with vanilla JavaScript, the project demonstrates dynamic content rendering, conditional UI states, touch-friendly navigation and client-side image generation with native sharing capabilities. Developed as a personal demonstration using mock data and original visual assets, with a focus on accessibility, responsive design and user experience.",
+    view: "https://github.com/kamila-wilczynska/Wrap-2026",
+    live: "https://kamila-wilczynska.github.io/Wrap-2026/",
+  },
+  {
+    category: "Commercial Projects",
+    imgsrc: tickets,
+    title: "Tickets booking",
+    Technologies: "HTML, CSS, JavaScript",
+    text: "This independently developed demo showcases frontend techniques applied in a commercial environment, using original design, simulated data and a mock payment flow. The project features a responsive, multi-step ticket booking experience with dynamic forms, real-time pricing and ticket quantity controls. In my professional work, I have also integrated booking workflows with HubSpot and backend APIs.",
+    view: "https://github.com/kamila-wilczynska/Live-Show",
+    live: "https://kamila-wilczynska.github.io/Live-Show/?user=member",
+  },
   {
     category: "React Projects",
     imgsrc: project1,

@@ -5,6 +5,9 @@ import ProjectCard from "../ProjectCard/ProjectCard";
 
 function Work() {
   // Filtruj data based on category
+  const commercialProjects = ProjectCardData.filter(
+    (project) => project.category === "Commercial Projects"
+  );
   const groupProjects = ProjectCardData.filter(
     (project) => project.category === "Group Projects"
   );
@@ -20,6 +23,21 @@ function Work() {
 
   return (
     <div className={styles.work_container}>
+      {/* Based on Commercial Projects Section */}
+      <h2>Based on Commercial Projects</h2>
+      <div className={styles.project_container}>
+        {commercialProjects.map((value, index) => (
+          <ProjectCard
+            key={index}
+            imgsrc={value.imgsrc}
+            title={value.title}
+            text={value.text}
+            view={value.view}
+            live={value.live}
+          />
+        ))}
+      </div>
+
       {/* Group Projects Section */}
       <h2>Group Projects</h2>
       <div className={styles.project_container}>
