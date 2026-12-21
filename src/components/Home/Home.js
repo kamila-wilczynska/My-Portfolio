@@ -9,7 +9,11 @@ function Home() {
   return (
     <div>
       <Navbar />
-      <Hero heading="FULL STACK WEB DEVELOPER " heroImage={heroImage} />
+      <Hero
+        heading="WEB DEVELOPMENT & SYSTEM INTEGRATIONS"
+        text="Bringing together development, technical troubleshooting and reliable digital solutions."
+        heroImage={heroImage}
+      />
       <AboutContent />
       <Footer />
     </div>

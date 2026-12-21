@@ -8,6 +8,9 @@ function Work() {
   const commercialProjects = ProjectCardData.filter(
     (project) => project.category === "Commercial Projects"
   );
+  const vibeCodingProjects = ProjectCardData.filter(
+    (project) => project.category === "Vibe Coding"
+  );
   const groupProjects = ProjectCardData.filter(
     (project) => project.category === "Group Projects"
   );
@@ -27,6 +30,21 @@ function Work() {
       <h2>Based on Commercial Projects</h2>
       <div className={styles.project_container}>
         {commercialProjects.map((value, index) => (
+          <ProjectCard
+            key={index}
+            imgsrc={value.imgsrc}
+            title={value.title}
+            text={value.text}
+            view={value.view}
+            live={value.live}
+          />
+        ))}
+      </div>
+
+      {/* Vibe Coding Section */}
+      <h2>Vibe Coding</h2>
+      <div className={styles.project_container}>
+        {vibeCodingProjects.map((value, index) => (
           <ProjectCard
             key={index}
             imgsrc={value.imgsrc}

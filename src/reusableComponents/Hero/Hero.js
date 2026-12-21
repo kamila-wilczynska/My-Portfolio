@@ -14,9 +14,9 @@ function Hero({
       <div className={styles.mask}>
         <img className={styles.image} alt="hero" src={heroImage} />
         <div className={styles.content}>
-          {showIntro && <p>Hi, I am Kamila</p>}
+          {showIntro && <p>Hi, I'm Kamila</p>}
           <h1>{heading}</h1>
-          <p>{text}</p>
+          <p className={text ? styles.description : undefined}>{text}</p>
           {showButtons && (
             <div>
               <Link to="/projects" className={styles.btn}>

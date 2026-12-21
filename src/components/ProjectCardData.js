@@ -12,6 +12,7 @@ import wilkowyja from "./assets/images/wilkowyja.png";
 import scheduler from "./assets/images/scheduler.png";
 import wrap2026 from "./assets/images/wrap2026img.png";
 import tickets from "./assets/images/tickets.png";
+import subskeeper from "./assets/images/subskeeper.png";
 
 const ProjectCardData = [
   {
@@ -31,6 +32,15 @@ const ProjectCardData = [
     text: "This independently developed demo showcases frontend techniques applied in a commercial environment, using original design, simulated data and a mock payment flow. The project features a responsive, multi-step ticket booking experience with dynamic forms, real-time pricing and ticket quantity controls. In my professional work, I have also integrated booking workflows with HubSpot and backend APIs.",
     view: "https://github.com/kamila-wilczynska/Live-Show",
     live: "https://kamila-wilczynska.github.io/Live-Show/?user=member",
+  },
+  {
+    category: "Vibe Coding",
+    imgsrc: subskeeper,
+    title: "SubsKeeper",
+    Technologies: "Next.js, React, Firebase, Capacitor",
+    text: "A personal Vibe Coding project that helps users track subscriptions, monitor renewal dates and receive reminders before charges. Built with Next.js and Firebase, with a responsive web experience and Android app published through Capacitor.",
+    view: "https://github.com/kamila-wilczynska/subscription-tracker",
+    live: "https://play.google.com/store/apps/details?id=com.subskeeper.app",
   },
   {
     category: "React Projects",
